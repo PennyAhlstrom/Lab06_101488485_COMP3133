@@ -1,0 +1,48 @@
+{
+  // Visit https://aka.ms/tsconfig to read more about this file
+  "compilerOptions": {
+    // File Layout - provided location of source code and where output/build directory will be (this is where javascript file will be saved)
+    "rootDir": "./src", // match this to whatever you name your root folder
+    "outDir": "./dist", // Created automatically where when we complie out code
+
+    // Environment Settings
+    // See also https://aka.ms/tsconfig/module
+    // "module": "nodenext", // Commented out this
+    // "target": "esnext", // Commented out this
+    // "types": [], // Commented out this
+    // For nodejs:
+    // "lib": ["esnext"],
+    // "types": ["node"],
+    // and npm install -D @types/node
+
+    // Other Outputs
+    // Comment out these three too
+    // "sourceMap": true, // Commented out this
+    // "declaration": true, // Commented out this
+    // "declarationMap": true, // Commented out this
+
+    // Stricter Typechecking Options
+    // Commented these two out too
+    // "noUncheckedIndexedAccess": true, // Commented out this
+    // "exactOptionalPropertyTypes": true, // Commented out this
+
+    // Style Options
+    // "noImplicitReturns": true,
+    // "noImplicitOverride": true,
+    // "noUnusedLocals": true,
+    // "noUnusedParameters": true,
+    // "noFallthroughCasesInSwitch": true,
+    // "noPropertyAccessFromIndexSignature": true,
+
+    // Recommended Options
+    // NOTE Commented all of these out
+    // "strict": true, // Commented out this
+    // "jsx": "react-jsx", // Commented out this
+    // "verbatimModuleSyntax": true, // Commented out this
+    // "isolatedModules": true, // Commented out this
+    // "noUncheckedSideEffectImports": true, // Commented out this
+    // "moduleDetection": "force", // Commented out this
+    // "skipLibCheck": true, // Commented out this 
+    // NOTE Everything between my comments // Commented out this
+  }
+}
